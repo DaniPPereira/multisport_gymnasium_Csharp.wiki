@@ -50,4 +50,3 @@ O sistema dispõe de 4 componentes principais.
 
 • O utilizador poderá usufruir de 100% da aplicação em qualquer lugar com acesso a internet
 
-[Voltar para Home](https://bitbucket.org/manuelfernandes02/repo_g09/wiki/Home)
