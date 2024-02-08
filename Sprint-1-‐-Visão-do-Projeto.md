@@ -19,7 +19,7 @@ Há vários benefícios neste projetos tais como a integração dos alunos, o al
 
 ## Diagrama de Contexto do Sistema ##
 
-![Use Case Diagram1.png](https://bitbucket.org/repo/bxez9X6/images/2316801343-Use%20Case%20Diagram1.png)
+<img width="634" alt="2316801343-Use Case Diagram1" src="https://github.com/DaniPPereira/multisport_gymnasium_Csharp/assets/95705913/1a9a45d3-6272-4ece-a6c1-fc488769ed15">
 
 ## Atores##
 
